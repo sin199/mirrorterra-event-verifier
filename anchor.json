@@ -1,0 +1,19 @@
+{
+  "network": "Concordium testnet",
+  "contract": [
+    2481,
+    0
+  ],
+  "source_event": "h:366499",
+  "world_event_utc": "2026-12-06T09:31:10.133554Z",
+  "sha256": "36ea10ea387b47f6f86db681bafa60b8426254350c7b602f178a7449a9be0cbb",
+  "registered_at_utc": "2026-12-06T13:34:48.604+00:00",
+  "transaction_hash": "2a4e37d97dea565f5d96d7eb83b62ae85db78b506d00d7bb0ca8d028fe89d981",
+  "explorer": "https://ccdexplorer.io/testnet/transaction/2a4e37d97dea565f5d96d7eb83b62ae85db78b506d00d7bb0ca8d028fe89d981",
+  "registrar": "4q6T8NiLG78Z5xBu5RCC8RPoYRTsRpjgYECXkPNrAVTcq1Yaac",
+  "block_hash": "b74e7c69167217cffdedb316f5385b7ebc537e19f24d38293eaf54b8613adcef",
+  "registrar_bytes_hex": "f84aa22222051df5e52e99dd1cc2c12ec3be0dce5ea90ecb754033515b447838",
+  "registration_event_hex": "0036ea10ea387b47f6f86db681bafa60b8426254350c7b602f178a7449a9be0cbbf84aa22222051df5e52e99dd1cc2c12ec3be0dce5ea90ecb754033515b4478381c77904ba2010000",
+  "getFile_hex": "011c77904ba2010000f84aa22222051df5e52e99dd1cc2c12ec3be0dce5ea90ecb754033515b447838",
+  "edited_file_getFile_hex": "00"
+}
